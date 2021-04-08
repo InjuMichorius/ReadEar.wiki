@@ -20,3 +20,12 @@ _I would say average (for my age). I don't know anything about html or programmi
 _Running, sculpting and volunteering_
 
 # Insights
+We also tested a few of our applications, and to be honest.. Everything failed. But this is also an insight and very important to write down. Designing something for someone who is visually impaired is hard. I have no idea what it's like to be (almost) blind and I've never used a screenreader before.
+Having said that, watching Roger Ravelli go through our website was the most interesting testing experience i've ever had. The most important insight we got was the darkmode. Apparently white color is very exhausting for the eyes. As we expected, it's important to have high contrasts and big fonts.
+* Design
+  * High contrast
+  * Big font
+  * Dark mode
+* TAB doesn't always work with screenreaders on
+* Roger Ravelli can't see in the center of his vision, but he can see the sides
+* Roger is very eager to learn and curious. He tried to do a lot of different things without us asking
