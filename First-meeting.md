@@ -9,7 +9,7 @@ _It's hard for me to see things in the center of my vision, but I am able to see
 
 **What is your environment?**
 
-_I use my mobile to look at something. If I want to go to a website, I use Safari with the standard Apple screenreader. If I want to work or edit something, I use my computer. I've got a Windows computer and use Google Chrome as my main brwoser._
+_I use my mobile to look at something. If I want to go to a website, I use Safari with the standard Apple screenreader. If I want to work or edit something, I use my computer. I've got a Windows computer and use Google Chrome as my main browser. I also use a extension and a theme; Night Eye and Just black_
 
 **How experienced are you with technology?**
 
