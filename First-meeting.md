@@ -1,0 +1,1 @@
+Today we had our first meeting with Roger
