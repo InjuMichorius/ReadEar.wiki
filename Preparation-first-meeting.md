@@ -2,11 +2,11 @@ Our first meeting with Roger Ravelli will be on the 8th of April, 2021. This mee
 
 # Questions for Roger Ravelli
 * How much are you able to see?
-* * Does contrast matter?
-* * Which colors are pleasing?
-* * Brightness of the screen?
-* * Do you have to use braille?
-* * Size / thickness of the letters
+  * Does contrast matter?
+  * Which colors are pleasing?
+  * Brightness of the screen?
+  * Do you have to use braille?
+  * Size / thickness of the letters
 
 * What kind of data do you use?
 * Do you use a computer often?
