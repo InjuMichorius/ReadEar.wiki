@@ -1,3 +1,5 @@
+![Image of a program where you can talk to each other and see each other through a website](https://github.com/InjuMichorius/exclusiveTableDesign/blob/master/img/documentatie/talk.png)
+
 Our first meeting with Roger Ravelli went really well! I wish I could spend more time researching and talking to him. He used to work as a renewable energy specialist, but he quit this job very recently (31 March, 2021). Roger is an intelligent man, very studious and like a lot of things. He sculpts, runs, is a member of several foundations and very active on Linkedin.
 
 # Questions
