@@ -6,6 +6,9 @@
 
 [Preparation second meeting](https://github.com/InjuMichorius/NewSight/wiki/Preparation-second-meeting) 🏗️
 
+[Second meeting results](https://github.com/InjuMichorius/NewSight/wiki/Second-meeting-results) 🙆‍♂️
+
+
 
 # Research
 
