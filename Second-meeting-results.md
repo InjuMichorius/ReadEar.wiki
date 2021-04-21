@@ -1,8 +1,3 @@
-# NewSight
-I didn't really know what to develop for Roger, so I decided to build a simple news site, using an API. I chose this concept, because the first site he tests when he installs a new extension is NOS. While developing, I was thinking about the test. The news API application didn't really suit a test environment. That's why I decided to create a different test, as shown in **"Test"**.
-
-![Picture of news application](https://github.com/InjuMichorius/NewSight/blob/master/public/img/documentatie/newsApplicationTest.jpg)
-
 # Test
 Today the test went so so. I didn't realise Roger is always zoomed in because of his screenreader called Supernova. Some people in our team have already found major issues about this screenreader: it overrides css, the user is not able to use TAB and it has a very bad screenreader service. Having said that, our job as designers is to find a solution, not critisize someone else's workspace (so Supernova it is!).
 
