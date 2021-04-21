@@ -13,3 +13,5 @@
 # Research
 
 [Screenreader](https://github.com/InjuMichorius/exclusiveTableDesign/wiki/Screenreader) 👓
+
+[Remote testing](https://github.com/InjuMichorius/ReadEar/wiki/Remote-testing) 🕹️
