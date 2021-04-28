@@ -8,7 +8,7 @@
 
 [Second meeting results](https://github.com/InjuMichorius/NewSight/wiki/Second-meeting-results) 🙆‍♂️
 
-
+[Preparation third meeting](https://github.com/InjuMichorius/ReadEar/wiki/Preparation-third-meeting) 🥁
 
 # Research
 
