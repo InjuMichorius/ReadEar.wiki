@@ -16,4 +16,6 @@
 
 [Remote testing](https://github.com/InjuMichorius/ReadEar/wiki/Remote-testing) 🕹️
 
+[Semantically correct table](https://github.com/InjuMichorius/ReadEar/wiki/Semantically-correct-table) 📈
+
 [Keyboard accessibility](https://github.com/InjuMichorius/ReadEar/wiki/Keyboard-Accessibility) ⌨️
