@@ -12,7 +12,7 @@
 
 # Research
 
-[Roger Ravelli](https://github.com/InjuMichorius/ReadEar/wiki/Roger-Ravelli) 🤷‍♂️
+[Roger Ravelli](https://github.com/InjuMichorius/ReadEar/wiki/Roger-Ravelli) 🏃‍♂️
 
 [Screenreader](https://github.com/InjuMichorius/exclusiveTableDesign/wiki/Screenreader) 👓
 
