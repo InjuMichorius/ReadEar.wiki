@@ -19,7 +19,7 @@ Visually impaired people will, in addition to using a screen reader, often also 
 * Space bar (check / uncheck)
 * Radio button
 
-**Arrows **(select option)
+**Arrows**
 * Tab (navigate to next element)
 * Select (dropdown menu)
 * Space bar (open menu)
