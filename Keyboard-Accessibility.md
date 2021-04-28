@@ -30,5 +30,6 @@ Visually impaired people will, in addition to using a screen reader, often also 
 * Space bar (scroll 1x screen size vertically)
 * Shift + Spacebar (same as above, but back)
 
-Source 1:
+## Source
+
 WebAIM: Keyboard Accessibility. (2020, November 10). Retrieved April 7, 2021, from https://webaim.org/techniques/keyboard/
