@@ -33,4 +33,6 @@ The ```<caption>``` tag is important for a screen reader. This makes a screen re
 
 A graph that has been placed in html via an image can best be explained with the alt text. This allows a screen reader to explain what it says. However, this requires an extensive explanation of the image.
 
-# Sources
+## Sources
+* N. (z.d.). Tables - Accessibility Introduction. Geraadpleegd op 7 april 2021, van https://a11y-101.com/development/tables
+* How screen readers navigate data tables - Tink - Léonie Watson. (2020, 28 september). Geraadpleegd op 7 april 2021, van https://tink.uk/how-screen-readers-navigate-data-tables/
