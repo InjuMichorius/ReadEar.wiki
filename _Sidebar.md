@@ -10,6 +10,8 @@
 
 [Preparation third meeting](https://github.com/InjuMichorius/ReadEar/wiki/Preparation-third-meeting) 🥁
 
+[Third meeting results](https://github.com/InjuMichorius/ReadEar/wiki/Third-meeting) 🎨
+
 # Research
 
 [Roger Ravelli](https://github.com/InjuMichorius/ReadEar/wiki/Roger-Ravelli) 🏃‍♂️
