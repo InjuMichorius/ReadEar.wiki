@@ -15,12 +15,10 @@ This will be the last official test where we can ask Roger questions about our a
 * Does the design have enough contrast?
 * Do you like the colors?
 * What books are you currently reading?
-
-
-I'm going to test my appliction, because it will be the first time Roger tries one of our application on his mobile device.
 * Do you like Rob?
 * Do you prefer English or Dutch?
 * Would you like a functionality that let's you master the volume?
 * Do you like the font-family/font-size?
 * Do you have anything to add?
 
+I'm going to test my appliction, because it will be the first time Roger tries one of our application on his mobile device.
