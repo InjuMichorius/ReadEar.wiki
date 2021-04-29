@@ -5,6 +5,7 @@
 * He likes to run
 * Member of a book club
 * Volunteer eye association with eye diseases (Macular degeneration association)
+* renewable energy specialist
 
 
 # Sight
