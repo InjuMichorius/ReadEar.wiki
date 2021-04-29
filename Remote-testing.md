@@ -23,3 +23,8 @@ Make a list for the participant explaining what he or she has to do on your site
 2. **Scenarios and tasks.** Create a scenario for the participant and apply tasks that he or she has to perform on your website. For example: You are cooking but you no longer remember the recipe of pancakes. Search the website for the needed recipe.
 
 3. **Questions about the experience.** These are the last questions. This is where you complete your research. For example, ask how the experience was, what did you think was good and what could be improved, or ask how the participant will describe the website.
+
+# Insights
+* Roger cannot share his SuperNova
+* Hard to get in contact with
+* Don't talk at the same time
